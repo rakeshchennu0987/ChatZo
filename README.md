@@ -23,7 +23,7 @@ ChatZo is ideal for applications requiring real-time messaging capabilities with
 
 1. **Clone the repository**:
 ```bash
-   git clone https://github.com/MUIabk/ChatZo.git
+   git clone https://github.com/rakeshchennu0987/ChatZo.git
    cd ChatZo
 ```
 2. **In root server directory you should run your go project**
